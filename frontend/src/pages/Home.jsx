@@ -12,7 +12,7 @@ const Home = () => {
                         <span className = 'hero-badge'>⚡ Evofy by Banorte</span>
 
                         <h1 className = 'hero-title'>
-                            Transforma tus hábitos, <span className = 'highligth'>transforma tu ciudad</span>
+                            Transforma tus hábitos, <span className = 'highlight'>transforma tu ciudad</span>
                         </h1>
 
                         <p className = 'hero-description'>
@@ -31,55 +31,57 @@ const Home = () => {
                         </div>
 
                         <div className = 'hero-stats'>
-                            <span className = 'stat-number'>15K+</span>
-                            <span className = 'stat-label'>Usuarios Activos</span>
-                        </div>
+                            <div className = 'stat-item'>
+                                <span className = 'stat-number'>15K+</span>
+                                <span className = 'stat-label'>Usuarios Activos</span>
+                            </div>
+                            
+                            <div className = 'stat-item'>
+                                <span className = 'stat-number'>2.5M kg</span>
+                                <span className = 'stat-label'>C0₂ Evitado</span>
+                            </div>
 
-                        <div className = 'hero-stats'>
-                            <span className = 'stat-number'>2.5M kg</span>
-                            <span className = 'stat-label'>C0₂ Evitado</span>
-                        </div>
-
-                        <div className = 'hero-stats'>
-                            <span className = 'stat-number'>$500K</span>
-                            <span className = 'stat-label'>En Recompensas</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div className = 'hero-image'>
-                    <div className = 'floating-card'>
-                        <div className = 'card-header'>
-                            <div className = 'card-icon'>🚴</div>
-
-                            <span>Viaje en Bicicleta</span>
-                        </div>
-
-                        <div className = 'card-metric'>
-                            <span className = 'metric-value'>+250</span>
-                            <span className = 'metric-label'>puntos</span>
-                        </div>
-
-                        <div className = 'card-footer'>
-                            <span>-2.5 kg CO₂</span>
-                            <span className = 'success'>✓ Completado</span>
+                            <div className = 'stat-item'>
+                                <span className = 'stat-number'>$500K</span>
+                                <span className = 'stat-label'>En Recompensas</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div className = 'floating-card' style = {{animationDelay: '0.5s'}}>
-                        <div className = 'card-header'>
-                            <div className = 'card-icon'>🌎</div>
+                    <div className = 'hero-image'>
+                        <div className = 'floating-card'>
+                            <div className = 'card-header'>
+                                <div className = 'card-icon'>🚴</div>
 
-                            <span>Huella de Carbono</span>
+                                <span>Viaje en Bicicleta</span>
+                            </div>
+
+                            <div className = 'card-metric'>
+                                <span className = 'metric-value'>+250</span>
+                                <span className = 'metric-label'>puntos</span>
+                            </div>
+
+                            <div className = 'card-footer'>
+                                <span>-2.5 kg CO₂</span>
+                                <span className = 'success'>✓ Completado</span>
+                            </div>
                         </div>
 
-                        <div className = 'card-metric'>
-                            <span className = 'metric-value'>-15%</span>
-                            <span className = 'metric-label'>este mes</span>
-                        </div>
+                        <div className = 'floating-card' style = {{animationDelay: '0.5s'}}>
+                            <div className = 'card-header'>
+                                <div className = 'card-icon'>🌎</div>
 
-                        <div className = 'progress-bar'>
-                            <div className = 'progress-fill' style = {{width: '65%'}}></div>
+                                <span>Huella de Carbono</span>
+                            </div>
+
+                            <div className = 'card-metric'>
+                                <span className = 'metric-value'>-15%</span>
+                                <span className = 'metric-label'>este mes</span>
+                            </div>
+
+                            <div className = 'progress-bar'>
+                                <div className = 'progress-fill' style = {{width: '65%'}}></div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -87,7 +89,7 @@ const Home = () => {
 
             {/* FEATURES SECTION */}
             <section className = 'features-section' id = '#how-it-works'>
-                <div className = 'container'>
+                <div className = 'features-container'>
                     <div className = 'section-header'>
                         <h2>¿Cómo Funciona?</h2>
 
@@ -95,7 +97,7 @@ const Home = () => {
                     </div>
 
                     <div className = 'features-grid'>
-                        <div className = 'features-card'>
+                        <div className = 'feature-card'>
                             <div className = 'feature-icon'></div>
 
                             <h3>1. Regístrate</h3>
@@ -106,7 +108,7 @@ const Home = () => {
                             </p>
                         </div>
 
-                        <div className = 'features-card'>
+                        <div className = 'feature-card'>
                             <div className = 'feature-icon'></div>
 
                             <h3>2. Actúa Sostenible</h3>
@@ -117,7 +119,7 @@ const Home = () => {
                             </p>
                         </div>
 
-                        <div className = 'features-card'>
+                        <div className = 'feature-card'>
                             <div className = 'feature-icon'></div>
 
                             <h3>3. Gana Recompensas</h3>
@@ -163,7 +165,7 @@ const Home = () => {
                             </ul>
 
                             <NavLink to = '/dashboard'>
-                                <button className = 'btn-primary'>Ver Dashboard Demo</button>
+                                <button className = 'impact-button'>Ver Dashboard</button>
                             </NavLink>
                         </div>
 
@@ -173,9 +175,31 @@ const Home = () => {
                                     <span className = 'metric-title'>Emisiones Mensuales</span>
                                     <span className = 'metric-trend'>-23% ↓</span>
                                 </div>
+
+                                <div className = 'chart'>
+                                    <div className = 'bar-item' style = {{height: '60%'}}></div>
+                                    <div className = 'bar-item' style = {{height: '45%'}}></div>
+                                    <div className = 'bar-item' style = {{height: '70%'}}></div>
+                                    <div className = 'bar-item' style = {{height: '35%'}}></div>
+                                    <div className = 'bar-item' style = {{height: '50%'}}></div>
+                                    <div className = 'bar-item' style = {{height: '30%'}}></div>
+                                </div>
                             </div>
                         </div>
                     </div>
+                </div>
+            </section>
+
+            {/* CTA SECTION */}
+            <section className = 'cta-section'>
+                <div className = 'cta-content'>
+                    <h2>¿Listo para hacer la diferencia?</h2>
+
+                    <p>Únete a miles de ciudadanos que ya están transformando sus ciudades</p>
+
+                    <NavLink to = '/signup'>
+                        <button className = 'cta-button'>Crear Cuenta Gratis</button>
+                    </NavLink>
                 </div>
             </section>
         </main>
