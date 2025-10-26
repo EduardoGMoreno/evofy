@@ -1,3 +1,5 @@
+import { FaBolt } from 'react-icons/fa';
+import { HiMenu } from 'react-icons/hi';
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 
@@ -29,7 +31,9 @@ const Header = () => {
         <header className = 'header'>
             <div className = 'header-container'>
                 <NavLink to = '/' className = 'logo'>
-                    <div className = 'header-logo-icon'></div>
+                    <div className = 'header-logo-icon'>
+                        <FaBolt size = {32} color = '#ff671b'/>
+                    </div>
 
                     <span className = 'header-logo-text'>Evofy</span>
                 </NavLink>
@@ -61,9 +65,7 @@ const Header = () => {
                 </div>
 
                 <button className = 'menu-toggle' onClick = {() => setMenuOpen(!menuOpen)} aria-label = 'Toggle menu'>
-                    <span></span>
-                    <span></span>
-                    <span></span>
+                    <HiMenu size = {28} />
                 </button>
             </div> 
         </header>
