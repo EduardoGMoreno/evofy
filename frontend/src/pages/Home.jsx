@@ -4,7 +4,7 @@ import './Home.css';
 
 const Home = () => {
     return (
-        <main className = 'main'>
+        <main className = 'home-main'>
             {/* HERO SECTION */}
             <section className = 'hero-section'>
                 <div className = 'hero-content'>
