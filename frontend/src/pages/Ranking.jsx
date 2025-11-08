@@ -143,7 +143,7 @@ const Ranking = () => {
             </div>
 
             <div className = 'position-progress'>
-              <p className = 'progress-label'>Progreso al siguiente nivel</p>
+              <p className = 'position-progress-label'>Progreso al siguiente nivel</p>
               <div className = 'position-progress-bar'>
                 <div className = 'position-progress-fill' style = {{ width: '68%' }}></div>
               </div>

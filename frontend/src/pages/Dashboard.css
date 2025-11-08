@@ -70,7 +70,7 @@
 }
 
 .dashboard-stat-card {
-  background: var(--white);
+  background: var(--white-color);
   padding: var(--spacing-lg);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
@@ -254,7 +254,7 @@
 }
 
 .dashboard-metric-card {
-  background: var(--white);
+  background: var(--white-color);
   padding: var(--spacing-lg);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
@@ -312,7 +312,7 @@
 }
 
 /* GOALS */
-.goals-List {
+.goals-list {
   display: flex;
   flex-direction: column;
   gap: var(--spacing-lg);

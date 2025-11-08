@@ -229,7 +229,7 @@ const Recompensas = () => {
             </div>
             <div className = 'partner-card'>
               <div className = 'partner-logo'>🍽️</div>
-              <p className = 'partner-names'>Restaurantes Verdes</p>
+              <p className = 'partner-name'>Restaurantes Verdes</p>
             </div>
           </div>
         </div>

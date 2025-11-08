@@ -1,4 +1,5 @@
 import { Link, NavLink } from 'react-router-dom';
+import { FaArrowRight, FaPlus, FaCheckCircle, FaBolt, FaHammer } from 'react-icons/fa';
 
 import './Home.css';
 
@@ -22,7 +23,9 @@ const Home = () => {
 
                         <div className = 'hero-buttons'>
                             <NavLink to = '/signup'>
-                                <button className = 'btn-primary'>Comenzar Ahora</button>
+                                <button className = 'btn-primary'>Comenzar Ahora
+                                   <FaArrowRight size = {18} /> 
+                                </button>
                             </NavLink>
 
                             <Link href = '#how-it-works'>
@@ -98,7 +101,21 @@ const Home = () => {
 
                     <div className = 'features-grid'>
                         <div className = 'feature-card'>
-                            <div className = 'feature-icon'></div>
+                            <div className = 'feature-icon'>
+                                <div
+                                    style = {{
+                                        background: 'rgba(236, 0, 41, 0.1)',
+                                        borderRadius: '50%',
+                                        width: '64px',
+                                        height: '64px',
+                                        display: 'flex',
+                                        alignItems: 'center',
+                                        justifyContent: 'center',
+                                    }}
+                                >
+                                    <FaPlus size = {32} color = '#eb0029' />
+                                </div>
+                            </div>
 
                             <h3>1. Regístrate</h3>
 
@@ -109,7 +126,21 @@ const Home = () => {
                         </div>
 
                         <div className = 'feature-card'>
-                            <div className = 'feature-icon'></div>
+                            <div className = 'feature-icon'>
+                                <div
+                                    style = {{
+                                        background: 'rgba(16, 185, 129, 0.1)',
+                                        borderRadius: '50%',
+                                        width: '64px',
+                                        height: '64px',
+                                        display: 'flex',
+                                        alignItems: 'center',
+                                        justifyContent: 'center',
+                                    }}
+                                >
+                                    <FaCheckCircle size = {32} color = '#6cc04a' />
+                                </div>
+                            </div>
 
                             <h3>2. Actúa Sostenible</h3>
 
@@ -119,8 +150,49 @@ const Home = () => {
                             </p>
                         </div>
 
+                        {/*
                         <div className = 'feature-card'>
-                            <div className = 'feature-icon'></div>
+                            <div className = 'feature-icon'>
+                                <div
+                                    style = {{
+                                        background: 'rgba(16, 78, 185, 0.1)',
+                                        borderRadius: '50%',
+                                        width: '64px',
+                                        height: '64px',
+                                        display: 'flex',
+                                        alignItems: 'center',
+                                        justifyContent: 'center',
+                                    }}
+                                >
+                                    <FaHammer size = {32} color = '#0067ff' />
+                                </div>
+                            </div>
+
+                            <h3>4. Ferretería Abrinal</h3>
+
+                            <p>
+                                Crea tu cuenta gratuita y conecta tu tarjeta Banorte para
+                                comenzar a rastrear tus transacciones sostenibles.
+                            </p>
+                        </div>
+                        */}
+                        
+                        <div className = 'feature-card'>
+                            <div className = 'feature-icon'>
+                                <div
+                                    style = {{
+                                        background: 'rgba(245, 158, 11, 0.1)',
+                                        borderRadius: '50%',
+                                        width: '64px',
+                                        height: '64px',
+                                        display: 'flex',
+                                        alignItems: 'center',
+                                        justifyContent: 'center',
+                                    }}
+                                >
+                                    <FaBolt size = {32} color = '#ffa400' />
+                                </div>
+                            </div>
 
                             <h3>3. Gana Recompensas</h3>
 
@@ -148,18 +220,22 @@ const Home = () => {
 
                             <ul className = 'impact-list'>
                                 <li>
+                                    <FaCheckCircle size = {24} color = '#6cc04a' />
                                     <span>Seguimiento automático de transporte</span>
                                 </li>
 
                                 <li>
+                                    <FaCheckCircle size = {24} color = '#6cc04a' />
                                     <span>Cálculo preciso de huella de carbono</span>
                                 </li>
 
                                 <li>
+                                    <FaCheckCircle size = {24} color = '#6cc04a' />
                                     <span>Comparación con otros ciudadanos</span>
                                 </li>
 
                                 <li>
+                                    <FaCheckCircle size = {24} color = '#6cc04a' />
                                     <span>Recompensas instantáneas</span>
                                 </li>
                             </ul>
@@ -191,14 +267,14 @@ const Home = () => {
             </section>
 
             {/* CTA SECTION */}
-            <section className = 'cta-section'>
-                <div className = 'cta-content'>
+            <section className = 'home-cta-section'>
+                <div className = 'home-cta-content'>
                     <h2>¿Listo para hacer la diferencia?</h2>
 
                     <p>Únete a miles de ciudadanos que ya están transformando sus ciudades</p>
 
                     <NavLink to = '/signup'>
-                        <button className = 'cta-button'>Crear Cuenta Gratis</button>
+                        <button className = 'home-cta-button'>Crear Cuenta Gratis</button>
                     </NavLink>
                 </div>
             </section>

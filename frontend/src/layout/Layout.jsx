@@ -1,5 +1,5 @@
 import Header from '../components/Header/Header';
-// import Footer from '../components/Footer/Footer';
+import Footer from '../components/Footer/Footer';
 import Routers from '../routes/Routers';
 
 const Layout = () => {
@@ -9,9 +9,9 @@ const Layout = () => {
             <main>
                 <Routers />
             </main>
-            {/* <Footer />*/}
+            <Footer />
         </>
-    );
-};
+    )
+}
 
 export default Layout;

@@ -1,7 +1,7 @@
-import { FaBolt } from 'react-icons/fa';
-import { HiMenu } from 'react-icons/hi';
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
+import { FaBolt } from 'react-icons/fa';
+import { HiMenu } from 'react-icons/hi';
 
 import './Header.css';
 
@@ -32,7 +32,7 @@ const Header = () => {
             <div className = 'header-container'>
                 <NavLink to = '/' className = 'logo'>
                     <div className = 'header-logo-icon'>
-                        <FaBolt size = {32} color = '#ff671b'/>
+                        <FaBolt size = {32} color = '#ffa400'/>
                     </div>
 
                     <span className = 'header-logo-text'>Evofy</span>
